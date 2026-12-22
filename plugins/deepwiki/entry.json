@@ -1,0 +1,10 @@
+{
+  "serviceBy": "Cognition",
+  "category": "development",
+  "auth": "none",
+  "docs": "https://docs.devin.ai/work-with-devin/deepwiki-mcp",
+  "testedOn": null,
+  "description": {
+    "it": "Fai domande su qualsiasi repository pubblico di GitHub e leggi la documentazione generata. Gratis, senza account."
+  }
+}

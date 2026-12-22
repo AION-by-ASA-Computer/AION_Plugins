@@ -1,0 +1,10 @@
+{
+  "serviceBy": "Fireflies.ai",
+  "category": "productivity",
+  "auth": "oauth",
+  "docs": "https://docs.fireflies.ai/getting-started/mcp-configuration.md",
+  "testedOn": null,
+  "description": {
+    "it": "Cerca nelle trascrizioni delle riunioni e leggi riassunti e attività con il server MCP ufficiale di Fireflies."
+  }
+}

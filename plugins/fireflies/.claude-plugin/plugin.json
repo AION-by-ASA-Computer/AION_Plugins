@@ -1,0 +1,18 @@
+{
+  "name": "fireflies",
+  "displayName": "Fireflies",
+  "version": "0.1.0",
+  "description": "Search meeting transcripts and read summaries and action items through Fireflies' official MCP server.",
+  "author": {
+    "name": "AION",
+    "url": "https://github.com/AION-by-ASA-Computer"
+  },
+  "homepage": "https://fireflies.ai",
+  "license": "Apache-2.0",
+  "keywords": [
+    "fireflies",
+    "meetings",
+    "transcripts",
+    "notes"
+  ]
+}

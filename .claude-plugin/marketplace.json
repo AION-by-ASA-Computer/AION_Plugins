@@ -1,0 +1,181 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "aion-plugins",
+  "description": "Plugins and MCP servers selected and configured by AION",
+  "owner": {
+    "name": "AION",
+    "url": "https://github.com/AION-by-ASA-Computer"
+  },
+  "plugins": [
+    {
+      "name": "calendly",
+      "displayName": "Calendly",
+      "description": "Check events, availability and event types and share booking links through Calendly's official MCP server.",
+      "version": "0.1.0",
+      "author": {
+        "name": "AION",
+        "url": "https://github.com/AION-by-ASA-Computer"
+      },
+      "category": "productivity",
+      "homepage": "https://calendly.com",
+      "tags": [
+        "calendly",
+        "scheduling",
+        "meetings",
+        "calendar"
+      ],
+      "source": "./plugins/calendly",
+      "aion": {
+        "serviceBy": "Calendly",
+        "auth": "oauth",
+        "docs": "https://developer.calendly.com/docs/mcp/calendly-mcp-server",
+        "testedOn": null,
+        "description": {
+          "it": "Consulta appuntamenti, disponibilità e tipi di evento e crea link di prenotazione con il server MCP ufficiale di Calendly."
+        }
+      }
+    },
+    {
+      "name": "clickup",
+      "displayName": "ClickUp",
+      "description": "Search, create and update ClickUp tasks, documents, comments and time entries through ClickUp's official MCP server.",
+      "version": "0.1.0",
+      "author": {
+        "name": "AION",
+        "url": "https://github.com/AION-by-ASA-Computer"
+      },
+      "category": "productivity",
+      "homepage": "https://clickup.com",
+      "tags": [
+        "clickup",
+        "tasks",
+        "project-management",
+        "docs",
+        "time-tracking"
+      ],
+      "source": "./plugins/clickup",
+      "aion": {
+        "serviceBy": "ClickUp",
+        "auth": "oauth",
+        "docs": "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server",
+        "testedOn": null,
+        "description": {
+          "it": "Cerca, crea e aggiorna attività, documenti, commenti e tempi di ClickUp con il server MCP ufficiale."
+        }
+      }
+    },
+    {
+      "name": "deepwiki",
+      "displayName": "DeepWiki",
+      "description": "Ask questions about any public GitHub repository and read its generated documentation. Free, no account needed.",
+      "version": "0.1.0",
+      "author": {
+        "name": "AION",
+        "url": "https://github.com/AION-by-ASA-Computer"
+      },
+      "category": "development",
+      "homepage": "https://deepwiki.com",
+      "tags": [
+        "deepwiki",
+        "github",
+        "documentation",
+        "open-source"
+      ],
+      "source": "./plugins/deepwiki",
+      "aion": {
+        "serviceBy": "Cognition",
+        "auth": "none",
+        "docs": "https://docs.devin.ai/work-with-devin/deepwiki-mcp",
+        "testedOn": null,
+        "description": {
+          "it": "Fai domande su qualsiasi repository pubblico di GitHub e leggi la documentazione generata. Gratis, senza account."
+        }
+      }
+    },
+    {
+      "name": "fireflies",
+      "displayName": "Fireflies",
+      "description": "Search meeting transcripts and read summaries and action items through Fireflies' official MCP server.",
+      "version": "0.1.0",
+      "author": {
+        "name": "AION",
+        "url": "https://github.com/AION-by-ASA-Computer"
+      },
+      "category": "productivity",
+      "homepage": "https://fireflies.ai",
+      "tags": [
+        "fireflies",
+        "meetings",
+        "transcripts",
+        "notes"
+      ],
+      "source": "./plugins/fireflies",
+      "aion": {
+        "serviceBy": "Fireflies.ai",
+        "auth": "oauth",
+        "docs": "https://docs.fireflies.ai/getting-started/mcp-configuration.md",
+        "testedOn": null,
+        "description": {
+          "it": "Cerca nelle trascrizioni delle riunioni e leggi riassunti e attività con il server MCP ufficiale di Fireflies."
+        }
+      }
+    },
+    {
+      "name": "github",
+      "displayName": "GitHub",
+      "description": "Repositories, issues, pull requests and code search through GitHub's official MCP server, with a personal access token. Read-only unless you change it.",
+      "version": "0.1.0",
+      "author": {
+        "name": "AION",
+        "url": "https://github.com/AION-by-ASA-Computer"
+      },
+      "category": "development",
+      "homepage": "https://github.com",
+      "tags": [
+        "github",
+        "git",
+        "issues",
+        "pull-requests",
+        "code"
+      ],
+      "source": "./plugins/github",
+      "aion": {
+        "serviceBy": "GitHub",
+        "auth": "token",
+        "docs": "https://github.com/github/github-mcp-server/blob/main/docs/remote-server.md",
+        "testedOn": null,
+        "description": {
+          "it": "Repository, issue, pull request e ricerca nel codice con il server MCP ufficiale di GitHub e un token personale. In sola lettura, se non lo cambi."
+        }
+      }
+    },
+    {
+      "name": "todoist",
+      "displayName": "Todoist",
+      "description": "Read, create, complete and reschedule Todoist tasks and projects through Todoist's official MCP server.",
+      "version": "0.1.0",
+      "author": {
+        "name": "AION",
+        "url": "https://github.com/AION-by-ASA-Computer"
+      },
+      "category": "productivity",
+      "homepage": "https://www.todoist.com",
+      "tags": [
+        "todoist",
+        "tasks",
+        "to-do",
+        "planning"
+      ],
+      "source": "./plugins/todoist",
+      "aion": {
+        "serviceBy": "Doist",
+        "auth": "oauth",
+        "docs": "https://developer.todoist.com/api/v1/todoist-mcp.md",
+        "testedOn": null,
+        "description": {
+          "it": "Leggi, crea, completa e riprogramma attività e progetti di Todoist con il server MCP ufficiale."
+        }
+      }
+    }
+  ]
+}

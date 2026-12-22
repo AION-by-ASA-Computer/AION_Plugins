@@ -1,0 +1,10 @@
+{
+  "serviceBy": "GitHub",
+  "category": "development",
+  "auth": "token",
+  "docs": "https://github.com/github/github-mcp-server/blob/main/docs/remote-server.md",
+  "testedOn": null,
+  "description": {
+    "it": "Repository, issue, pull request e ricerca nel codice con il server MCP ufficiale di GitHub e un token personale. In sola lettura, se non lo cambi."
+  }
+}

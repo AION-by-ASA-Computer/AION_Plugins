@@ -1,0 +1,40 @@
+{
+  "name": "github",
+  "displayName": "GitHub",
+  "version": "0.1.0",
+  "description": "Repositories, issues, pull requests and code search through GitHub's official MCP server, with a personal access token. Read-only unless you change it.",
+  "author": {
+    "name": "AION",
+    "url": "https://github.com/AION-by-ASA-Computer"
+  },
+  "homepage": "https://github.com",
+  "license": "Apache-2.0",
+  "keywords": [
+    "github",
+    "git",
+    "issues",
+    "pull-requests",
+    "code"
+  ],
+  "userConfig": {
+    "token": {
+      "type": "string",
+      "title": "Personal access token",
+      "description": "Create it on GitHub: Settings, Developer settings, Personal access tokens. A fine-grained token limited to the repositories you need is the safest choice.",
+      "required": true,
+      "sensitive": true
+    },
+    "read_only": {
+      "type": "boolean",
+      "title": "Read-only",
+      "description": "When on, the agent can read but cannot create or change anything.",
+      "default": true
+    },
+    "toolsets": {
+      "type": "string",
+      "title": "Tool groups",
+      "description": "GitHub tool groups to enable, separated by commas (for example: repos,issues,pull_requests,actions).",
+      "default": "context,repos,issues,pull_requests,users"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "deepwiki",
+  "displayName": "DeepWiki",
+  "version": "0.1.0",
+  "description": "Ask questions about any public GitHub repository and read its generated documentation. Free, no account needed.",
+  "author": {
+    "name": "AION",
+    "url": "https://github.com/AION-by-ASA-Computer"
+  },
+  "homepage": "https://deepwiki.com",
+  "license": "Apache-2.0",
+  "keywords": [
+    "deepwiki",
+    "github",
+    "documentation",
+    "open-source"
+  ]
+}

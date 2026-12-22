@@ -1,0 +1,10 @@
+{
+  "serviceBy": "Calendly",
+  "category": "productivity",
+  "auth": "oauth",
+  "docs": "https://developer.calendly.com/docs/mcp/calendly-mcp-server",
+  "testedOn": null,
+  "description": {
+    "it": "Consulta appuntamenti, disponibilità e tipi di evento e crea link di prenotazione con il server MCP ufficiale di Calendly."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "serviceBy": "Doist",
+  "category": "productivity",
+  "auth": "oauth",
+  "docs": "https://developer.todoist.com/api/v1/todoist-mcp.md",
+  "testedOn": null,
+  "description": {
+    "it": "Leggi, crea, completa e riprogramma attività e progetti di Todoist con il server MCP ufficiale."
+  }
+}

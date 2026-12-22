@@ -1,0 +1,10 @@
+{
+  "serviceBy": "ClickUp",
+  "category": "productivity",
+  "auth": "oauth",
+  "docs": "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server",
+  "testedOn": null,
+  "description": {
+    "it": "Cerca, crea e aggiorna attività, documenti, commenti e tempi di ClickUp con il server MCP ufficiale."
+  }
+}
