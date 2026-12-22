@@ -1,0 +1,18 @@
+{
+  "name": "trello",
+  "displayName": "Trello",
+  "version": "0.1.0",
+  "description": "Search, create and update boards, lists and cards through Trello's official MCP server.",
+  "author": {
+    "name": "AION",
+    "url": "https://github.com/AION-by-ASA-Computer"
+  },
+  "homepage": "https://trello.com",
+  "license": "Apache-2.0",
+  "keywords": [
+    "trello",
+    "boards",
+    "tasks",
+    "atlassian"
+  ]
+}

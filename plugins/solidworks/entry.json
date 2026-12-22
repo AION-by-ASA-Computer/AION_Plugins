@@ -1,0 +1,10 @@
+{
+  "serviceBy": "hjbaard (community)",
+  "category": "design",
+  "auth": "none",
+  "docs": "https://github.com/hjbaard/SolidWorks-MCP",
+  "testedOn": null,
+  "description": {
+    "it": "Modella parti e assiemi in SOLIDWORKS su questo computer Windows, con un server open source della community."
+  }
+}

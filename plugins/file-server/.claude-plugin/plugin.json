@@ -1,0 +1,27 @@
+{
+  "name": "file-server",
+  "displayName": "File server and NAS",
+  "version": "0.1.0",
+  "description": "Search, read and organise files in one folder you choose: a Windows share, a NAS or a local folder.",
+  "author": {
+    "name": "AION",
+    "url": "https://github.com/AION-by-ASA-Computer"
+  },
+  "homepage": "https://github.com/modelcontextprotocol/servers",
+  "license": "Apache-2.0",
+  "keywords": [
+    "files",
+    "nas",
+    "smb",
+    "windows",
+    "share"
+  ],
+  "userConfig": {
+    "folder": {
+      "type": "directory",
+      "title": "Folder",
+      "description": "The only folder the agent can reach, with everything below it. For a share type \\\\server\\share or a mapped drive. Your Windows account must already have access. Needs Node.js.",
+      "required": true
+    }
+  }
+}

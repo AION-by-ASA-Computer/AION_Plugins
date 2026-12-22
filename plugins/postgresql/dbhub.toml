@@ -1,0 +1,16 @@
+# DBHub configuration. The connection string is asked by AION Desktop, kept in the OS keychain and passed as DBHUB_DSN.
+# Read-only on purpose, with at most 1000 rows per query. Same settings as DBHub's own Claude Code plugin.
+
+[[sources]]
+id = "default"
+dsn = "${DBHUB_DSN}"
+
+[[tools]]
+name = "execute_sql"
+source = "default"
+readonly = true
+max_rows = 1000
+
+[[tools]]
+name = "search_objects"
+source = "default"

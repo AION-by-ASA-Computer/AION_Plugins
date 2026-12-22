@@ -1,0 +1,17 @@
+{
+  "name": "blender",
+  "displayName": "Blender",
+  "version": "0.1.0",
+  "description": "Create and change 3D scenes in Blender on this computer, through an open source community server.",
+  "author": {
+    "name": "AION",
+    "url": "https://github.com/AION-by-ASA-Computer"
+  },
+  "homepage": "https://www.blender.org",
+  "license": "Apache-2.0",
+  "keywords": [
+    "blender",
+    "3d",
+    "rendering"
+  ]
+}

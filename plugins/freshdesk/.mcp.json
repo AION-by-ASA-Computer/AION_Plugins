@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "freshdesk": {
+      "type": "http",
+      "url": "https://${user_config.subdomain}.freshdesk.com/mcp",
+      "headers": {
+        "Authorization": "${user_config.api_key}"
+      }
+    }
+  }
+}

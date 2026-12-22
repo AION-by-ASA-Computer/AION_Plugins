@@ -1,0 +1,40 @@
+{
+  "name": "google-workspace",
+  "displayName": "Google Workspace",
+  "version": "0.1.0",
+  "description": "Gmail, Drive, Calendar, Docs and Sheets in read-only mode, through an open source community server. Your administrator creates the Google app.",
+  "author": {
+    "name": "AION",
+    "url": "https://github.com/AION-by-ASA-Computer"
+  },
+  "homepage": "https://workspace.google.com",
+  "license": "Apache-2.0",
+  "keywords": [
+    "google",
+    "gmail",
+    "drive",
+    "calendar",
+    "sheets"
+  ],
+  "userConfig": {
+    "client_id": {
+      "type": "string",
+      "title": "Client ID",
+      "description": "From an OAuth client of type \"Desktop app\" your administrator creates in Google Cloud, in a project where the APIs of the services are enabled.",
+      "required": true
+    },
+    "client_secret": {
+      "type": "string",
+      "title": "Client secret",
+      "description": "The secret of the same OAuth client.",
+      "required": true,
+      "sensitive": true
+    },
+    "email": {
+      "type": "string",
+      "title": "Google account",
+      "description": "The address you sign in with. After sign-in the server keeps its access in a folder of your Windows profile, not in AION.",
+      "required": true
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "serviceBy": "Autodesk",
+  "category": "design",
+  "auth": "none",
+  "docs": "https://help.autodesk.com/cloudhelp/ENU/ADSKMCP-FusionDesktopMcp/files/ADSKMCP_FusionDesktopMcp_connecting_to_the_fusion_mcp_server_html.html",
+  "testedOn": null,
+  "description": {
+    "it": "Crea, modifica e controlla geometrie 3D in Autodesk Fusion con il server MCP integrato in Fusion."
+  }
+}

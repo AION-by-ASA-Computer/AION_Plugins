@@ -1,0 +1,10 @@
+{
+  "serviceBy": "Model Context Protocol",
+  "category": "productivity",
+  "auth": "none",
+  "docs": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+  "testedOn": null,
+  "description": {
+    "it": "Cerca, legge e organizza i file di una cartella scelta da te: una condivisione Windows, un NAS o una cartella locale."
+  }
+}

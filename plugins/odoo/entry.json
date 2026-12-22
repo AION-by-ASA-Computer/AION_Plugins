@@ -1,0 +1,10 @@
+{
+  "serviceBy": "ivnvxd (community)",
+  "category": "productivity",
+  "auth": "token",
+  "docs": "https://github.com/ivnvxd/mcp-server-odoo",
+  "testedOn": null,
+  "description": {
+    "it": "Cerca e legge clienti, ordini, fatture, prodotti e altri record di Odoo con un server open source della community. In sola lettura, se non lo cambi."
+  }
+}

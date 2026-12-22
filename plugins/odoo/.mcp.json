@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "odoo": {
+      "command": "uvx",
+      "args": [
+        "mcp-server-odoo@0.9.0"
+      ],
+      "env": {
+        "ODOO_URL": "${user_config.url}",
+        "ODOO_DB": "${user_config.database}",
+        "ODOO_USER": "${user_config.user}",
+        "ODOO_API_KEY": "${user_config.api_key}",
+        "ODOO_YOLO": "${user_config.access}"
+      }
+    }
+  }
+}

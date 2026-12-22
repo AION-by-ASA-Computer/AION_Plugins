@@ -1,0 +1,10 @@
+{
+  "serviceBy": "U-C4N (community)",
+  "category": "design",
+  "auth": "none",
+  "docs": "https://github.com/U-C4N/Autocad-MCP",
+  "testedOn": null,
+  "description": {
+    "it": "Legge, controlla e disegna file DWG e DXF con AutoCAD su questo computer Windows, con un server open source della community. In sola lettura, se non lo cambi."
+  }
+}

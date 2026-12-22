@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "autocad": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "autocad-mcp-pro[com,pdf,office]==1.9.0",
+        "autocad-mcp"
+      ],
+      "env": {
+        "READ_ONLY": "${user_config.read_only}",
+        "ALLOWED_PATHS": "${user_config.folders}"
+      }
+    }
+  }
+}

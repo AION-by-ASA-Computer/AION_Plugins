@@ -8,6 +8,90 @@
   },
   "plugins": [
     {
+      "name": "autocad",
+      "displayName": "AutoCAD",
+      "description": "Read, check and draw DWG and DXF files with AutoCAD on this Windows computer, through an open source community server. Read-only unless you change it.",
+      "version": "0.1.0",
+      "author": {
+        "name": "AION",
+        "url": "https://github.com/AION-by-ASA-Computer"
+      },
+      "category": "design",
+      "homepage": "https://www.autodesk.com/products/autocad",
+      "tags": [
+        "autocad",
+        "cad",
+        "dwg",
+        "dxf"
+      ],
+      "source": "./plugins/autocad",
+      "aion": {
+        "serviceBy": "U-C4N (community)",
+        "auth": "none",
+        "docs": "https://github.com/U-C4N/Autocad-MCP",
+        "testedOn": null,
+        "description": {
+          "it": "Legge, controlla e disegna file DWG e DXF con AutoCAD su questo computer Windows, con un server open source della community. In sola lettura, se non lo cambi."
+        }
+      }
+    },
+    {
+      "name": "autodesk-fusion",
+      "displayName": "Autodesk Fusion",
+      "description": "Create, change and inspect 3D geometry in Autodesk Fusion through the MCP server built into Fusion.",
+      "version": "0.1.0",
+      "author": {
+        "name": "AION",
+        "url": "https://github.com/AION-by-ASA-Computer"
+      },
+      "category": "design",
+      "homepage": "https://www.autodesk.com/products/fusion-360",
+      "tags": [
+        "autodesk",
+        "fusion",
+        "fusion-360",
+        "cad",
+        "cam"
+      ],
+      "source": "./plugins/autodesk-fusion",
+      "aion": {
+        "serviceBy": "Autodesk",
+        "auth": "none",
+        "docs": "https://help.autodesk.com/cloudhelp/ENU/ADSKMCP-FusionDesktopMcp/files/ADSKMCP_FusionDesktopMcp_connecting_to_the_fusion_mcp_server_html.html",
+        "testedOn": null,
+        "description": {
+          "it": "Crea, modifica e controlla geometrie 3D in Autodesk Fusion con il server MCP integrato in Fusion."
+        }
+      }
+    },
+    {
+      "name": "blender",
+      "displayName": "Blender",
+      "description": "Create and change 3D scenes in Blender on this computer, through an open source community server.",
+      "version": "0.1.0",
+      "author": {
+        "name": "AION",
+        "url": "https://github.com/AION-by-ASA-Computer"
+      },
+      "category": "design",
+      "homepage": "https://www.blender.org",
+      "tags": [
+        "blender",
+        "3d",
+        "rendering"
+      ],
+      "source": "./plugins/blender",
+      "aion": {
+        "serviceBy": "ahujasid (community)",
+        "auth": "none",
+        "docs": "https://github.com/ahujasid/mcp-for-blender",
+        "testedOn": null,
+        "description": {
+          "it": "Crea e modifica scene 3D in Blender su questo computer, con un server open source della community."
+        }
+      }
+    },
+    {
       "name": "calendly",
       "displayName": "Calendly",
       "description": "Check events, availability and event types and share booking links through Calendly's official MCP server.",
@@ -65,6 +149,34 @@
       }
     },
     {
+      "name": "databricks-sql",
+      "displayName": "Databricks SQL",
+      "description": "Query the data of a Databricks workspace through Databricks' official managed MCP server, with a personal access token.",
+      "version": "0.1.0",
+      "author": {
+        "name": "AION",
+        "url": "https://github.com/AION-by-ASA-Computer"
+      },
+      "category": "database",
+      "homepage": "https://www.databricks.com",
+      "tags": [
+        "databricks",
+        "sql",
+        "lakehouse",
+        "analytics"
+      ],
+      "source": "./plugins/databricks-sql",
+      "aion": {
+        "serviceBy": "Databricks",
+        "auth": "token",
+        "docs": "https://learn.microsoft.com/azure/databricks/agents/mcp-tools/managed-mcp",
+        "testedOn": null,
+        "description": {
+          "it": "Interroga i dati di un workspace Databricks con il server MCP gestito ufficiale e un token personale."
+        }
+      }
+    },
+    {
       "name": "deepwiki",
       "displayName": "DeepWiki",
       "description": "Ask questions about any public GitHub repository and read its generated documentation. Free, no account needed.",
@@ -93,6 +205,63 @@
       }
     },
     {
+      "name": "fatture-in-cloud",
+      "displayName": "Fatture in Cloud (TeamSystem)",
+      "description": "Read and prepare invoices, expenses and clients in Fatture in Cloud, through an open source community server.",
+      "version": "0.1.0",
+      "author": {
+        "name": "AION",
+        "url": "https://github.com/AION-by-ASA-Computer"
+      },
+      "category": "productivity",
+      "homepage": "https://www.fattureincloud.it",
+      "tags": [
+        "fatture-in-cloud",
+        "teamsystem",
+        "invoices",
+        "accounting"
+      ],
+      "source": "./plugins/fatture-in-cloud",
+      "aion": {
+        "serviceBy": "Mediaform (community)",
+        "auth": "token",
+        "docs": "https://github.com/aringad/fattureincloud-mcp",
+        "testedOn": null,
+        "description": {
+          "it": "Legge e prepara fatture, spese e clienti in Fatture in Cloud, con un server open source della community."
+        }
+      }
+    },
+    {
+      "name": "file-server",
+      "displayName": "File server and NAS",
+      "description": "Search, read and organise files in one folder you choose: a Windows share, a NAS or a local folder.",
+      "version": "0.1.0",
+      "author": {
+        "name": "AION",
+        "url": "https://github.com/AION-by-ASA-Computer"
+      },
+      "category": "productivity",
+      "homepage": "https://github.com/modelcontextprotocol/servers",
+      "tags": [
+        "files",
+        "nas",
+        "smb",
+        "windows",
+        "share"
+      ],
+      "source": "./plugins/file-server",
+      "aion": {
+        "serviceBy": "Model Context Protocol",
+        "auth": "none",
+        "docs": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+        "testedOn": null,
+        "description": {
+          "it": "Cerca, legge e organizza i file di una cartella scelta da te: una condivisione Windows, un NAS o una cartella locale."
+        }
+      }
+    },
+    {
       "name": "fireflies",
       "displayName": "Fireflies",
       "description": "Search meeting transcripts and read summaries and action items through Fireflies' official MCP server.",
@@ -117,6 +286,61 @@
         "testedOn": null,
         "description": {
           "it": "Cerca nelle trascrizioni delle riunioni e leggi riassunti e attività con il server MCP ufficiale di Fireflies."
+        }
+      }
+    },
+    {
+      "name": "freecad",
+      "displayName": "FreeCAD",
+      "description": "Create and change 3D models in FreeCAD on this computer, through an open source community server.",
+      "version": "0.1.0",
+      "author": {
+        "name": "AION",
+        "url": "https://github.com/AION-by-ASA-Computer"
+      },
+      "category": "design",
+      "homepage": "https://www.freecad.org",
+      "tags": [
+        "freecad",
+        "cad",
+        "3d"
+      ],
+      "source": "./plugins/freecad",
+      "aion": {
+        "serviceBy": "neka-nat (community)",
+        "auth": "none",
+        "docs": "https://github.com/neka-nat/freecad-mcp/blob/main/docs/installation.md",
+        "testedOn": null,
+        "description": {
+          "it": "Crea e modifica modelli 3D in FreeCAD su questo computer, con un server open source della community."
+        }
+      }
+    },
+    {
+      "name": "freshdesk",
+      "displayName": "Freshdesk",
+      "description": "Search, read and update support tickets through Freshdesk's official MCP server, with an API key.",
+      "version": "0.1.0",
+      "author": {
+        "name": "AION",
+        "url": "https://github.com/AION-by-ASA-Computer"
+      },
+      "category": "productivity",
+      "homepage": "https://www.freshworks.com/freshdesk/",
+      "tags": [
+        "freshdesk",
+        "freshworks",
+        "support",
+        "tickets"
+      ],
+      "source": "./plugins/freshdesk",
+      "aion": {
+        "serviceBy": "Freshworks",
+        "auth": "token",
+        "docs": "https://support.freshdesk.com/support/solutions/articles/50000012670",
+        "testedOn": null,
+        "description": {
+          "it": "Cerca, legge e aggiorna i ticket di assistenza con il server MCP ufficiale di Freshdesk e una chiave API."
         }
       }
     },
@@ -150,6 +374,286 @@
       }
     },
     {
+      "name": "google-workspace",
+      "displayName": "Google Workspace",
+      "description": "Gmail, Drive, Calendar, Docs and Sheets in read-only mode, through an open source community server. Your administrator creates the Google app.",
+      "version": "0.1.0",
+      "author": {
+        "name": "AION",
+        "url": "https://github.com/AION-by-ASA-Computer"
+      },
+      "category": "productivity",
+      "homepage": "https://workspace.google.com",
+      "tags": [
+        "google",
+        "gmail",
+        "drive",
+        "calendar",
+        "sheets"
+      ],
+      "source": "./plugins/google-workspace",
+      "aion": {
+        "serviceBy": "taylorwilsdon (community)",
+        "auth": "customer-app",
+        "docs": "https://github.com/taylorwilsdon/google_workspace_mcp",
+        "testedOn": null,
+        "description": {
+          "it": "Gmail, Drive, Calendar, Documenti e Fogli in sola lettura, con un server open source della community. L'app Google la crea il tuo amministratore."
+        }
+      }
+    },
+    {
+      "name": "ibm-i",
+      "displayName": "IBM i (AS/400)",
+      "description": "Explore libraries and tables of an IBM i (AS/400) system and query Db2 in read-only mode, through IBM's open source MCP server.",
+      "version": "0.1.0",
+      "author": {
+        "name": "AION",
+        "url": "https://github.com/AION-by-ASA-Computer"
+      },
+      "category": "database",
+      "homepage": "https://github.com/IBM/ibmi-mcp-server",
+      "tags": [
+        "ibm-i",
+        "as400",
+        "db2",
+        "sql"
+      ],
+      "source": "./plugins/ibm-i",
+      "aion": {
+        "serviceBy": "IBM",
+        "auth": "token",
+        "docs": "https://github.com/IBM/ibmi-mcp-server/blob/main/docs/configuration.mdx",
+        "testedOn": null,
+        "description": {
+          "it": "Esplora librerie e tabelle di un sistema IBM i (AS/400) e interroga Db2 in sola lettura, con il server MCP open source di IBM."
+        }
+      }
+    },
+    {
+      "name": "mysql",
+      "displayName": "MySQL",
+      "description": "Explore the structure of a MySQL database and query it in read-only mode, through the open source DBHub server.",
+      "version": "0.1.0",
+      "author": {
+        "name": "AION",
+        "url": "https://github.com/AION-by-ASA-Computer"
+      },
+      "category": "database",
+      "homepage": "https://www.mysql.com",
+      "tags": [
+        "database",
+        "sql",
+        "mysql",
+        "mariadb"
+      ],
+      "source": "./plugins/mysql",
+      "aion": {
+        "serviceBy": "Bytebase",
+        "auth": "token",
+        "docs": "https://dbhub.ai/docs/config/read-only-mode",
+        "testedOn": null,
+        "description": {
+          "it": "Esplora la struttura di un database MySQL e lo interroga in sola lettura, con il server open source DBHub."
+        }
+      }
+    },
+    {
+      "name": "odoo",
+      "displayName": "Odoo",
+      "description": "Search and read customers, orders, invoices, products and other Odoo records through an open source community server. Read-only unless you change it.",
+      "version": "0.1.0",
+      "author": {
+        "name": "AION",
+        "url": "https://github.com/AION-by-ASA-Computer"
+      },
+      "category": "productivity",
+      "homepage": "https://www.odoo.com",
+      "tags": [
+        "odoo",
+        "erp",
+        "crm",
+        "invoices"
+      ],
+      "source": "./plugins/odoo",
+      "aion": {
+        "serviceBy": "ivnvxd (community)",
+        "auth": "token",
+        "docs": "https://github.com/ivnvxd/mcp-server-odoo",
+        "testedOn": null,
+        "description": {
+          "it": "Cerca e legge clienti, ordini, fatture, prodotti e altri record di Odoo con un server open source della community. In sola lettura, se non lo cambi."
+        }
+      }
+    },
+    {
+      "name": "postgresql",
+      "displayName": "PostgreSQL",
+      "description": "Explore the structure of a PostgreSQL database and query it in read-only mode, through the open source DBHub server.",
+      "version": "0.1.0",
+      "author": {
+        "name": "AION",
+        "url": "https://github.com/AION-by-ASA-Computer"
+      },
+      "category": "database",
+      "homepage": "https://www.postgresql.org",
+      "tags": [
+        "database",
+        "sql",
+        "postgres",
+        "postgresql"
+      ],
+      "source": "./plugins/postgresql",
+      "aion": {
+        "serviceBy": "Bytebase",
+        "auth": "token",
+        "docs": "https://dbhub.ai/docs/config/read-only-mode",
+        "testedOn": null,
+        "description": {
+          "it": "Esplora la struttura di un database PostgreSQL e lo interroga in sola lettura, con il server open source DBHub."
+        }
+      }
+    },
+    {
+      "name": "power-bi",
+      "displayName": "Power BI",
+      "description": "Explore and query the semantic models open in Power BI Desktop, in read-only mode, through Microsoft's MCP server.",
+      "version": "0.1.0",
+      "author": {
+        "name": "AION",
+        "url": "https://github.com/AION-by-ASA-Computer"
+      },
+      "category": "database",
+      "homepage": "https://www.microsoft.com/power-platform/products/power-bi",
+      "tags": [
+        "power-bi",
+        "microsoft",
+        "dax",
+        "analytics"
+      ],
+      "source": "./plugins/power-bi",
+      "aion": {
+        "serviceBy": "Microsoft",
+        "auth": "none",
+        "docs": "https://github.com/microsoft/powerbi-modeling-mcp",
+        "testedOn": null,
+        "description": {
+          "it": "Esplora e interroga in sola lettura i modelli semantici aperti in Power BI Desktop, con il server MCP di Microsoft."
+        }
+      }
+    },
+    {
+      "name": "premiere-pro",
+      "displayName": "Adobe Premiere Pro",
+      "description": "Organise projects and edit sequences in Adobe Premiere Pro on this computer, through an open source community server.",
+      "version": "0.1.0",
+      "author": {
+        "name": "AION",
+        "url": "https://github.com/AION-by-ASA-Computer"
+      },
+      "category": "design",
+      "homepage": "https://www.adobe.com/products/premiere.html",
+      "tags": [
+        "premiere",
+        "adobe",
+        "video",
+        "editing"
+      ],
+      "source": "./plugins/premiere-pro",
+      "aion": {
+        "serviceBy": "hetpatel-11 (community)",
+        "auth": "none",
+        "docs": "https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP",
+        "testedOn": null,
+        "description": {
+          "it": "Organizza progetti e monta sequenze in Adobe Premiere Pro su questo computer, con un server open source della community."
+        }
+      }
+    },
+    {
+      "name": "salesforce",
+      "displayName": "Salesforce",
+      "description": "Search and read accounts, contacts, opportunities and other records through Salesforce's official MCP server. Your administrator creates the app.",
+      "version": "0.1.0",
+      "author": {
+        "name": "AION",
+        "url": "https://github.com/AION-by-ASA-Computer"
+      },
+      "category": "productivity",
+      "homepage": "https://www.salesforce.com",
+      "tags": [
+        "salesforce",
+        "crm",
+        "sales"
+      ],
+      "source": "./plugins/salesforce",
+      "aion": {
+        "serviceBy": "Salesforce",
+        "auth": "customer-app",
+        "docs": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/create-external-client-app.html",
+        "testedOn": null,
+        "description": {
+          "it": "Cerca e legge account, contatti, opportunità e altri record con il server MCP ufficiale di Salesforce. L'app la crea il tuo amministratore."
+        }
+      }
+    },
+    {
+      "name": "solidworks",
+      "displayName": "SOLIDWORKS",
+      "description": "Model parts and assemblies in SOLIDWORKS on this Windows computer, through an open source community server.",
+      "version": "0.1.0",
+      "author": {
+        "name": "AION",
+        "url": "https://github.com/AION-by-ASA-Computer"
+      },
+      "category": "design",
+      "homepage": "https://www.solidworks.com",
+      "tags": [
+        "solidworks",
+        "cad",
+        "3d"
+      ],
+      "source": "./plugins/solidworks",
+      "aion": {
+        "serviceBy": "hjbaard (community)",
+        "auth": "none",
+        "docs": "https://github.com/hjbaard/SolidWorks-MCP",
+        "testedOn": null,
+        "description": {
+          "it": "Modella parti e assiemi in SOLIDWORKS su questo computer Windows, con un server open source della community."
+        }
+      }
+    },
+    {
+      "name": "sql-server",
+      "displayName": "SQL Server",
+      "description": "Explore the structure of a SQL Server database and query it in read-only mode, through the open source DBHub server.",
+      "version": "0.1.0",
+      "author": {
+        "name": "AION",
+        "url": "https://github.com/AION-by-ASA-Computer"
+      },
+      "category": "database",
+      "homepage": "https://www.microsoft.com/sql-server",
+      "tags": [
+        "database",
+        "sql",
+        "mssql",
+        "sqlserver",
+        "microsoft"
+      ],
+      "source": "./plugins/sql-server",
+      "aion": {
+        "serviceBy": "Bytebase",
+        "auth": "token",
+        "docs": "https://dbhub.ai/docs/config/read-only-mode",
+        "testedOn": null,
+        "description": {
+          "it": "Esplora la struttura di un database SQL Server e lo interroga in sola lettura, con il server open source DBHub."
+        }
+      }
+    },
+    {
       "name": "todoist",
       "displayName": "Todoist",
       "description": "Read, create, complete and reschedule Todoist tasks and projects through Todoist's official MCP server.",
@@ -174,6 +678,34 @@
         "testedOn": null,
         "description": {
           "it": "Leggi, crea, completa e riprogramma attività e progetti di Todoist con il server MCP ufficiale."
+        }
+      }
+    },
+    {
+      "name": "trello",
+      "displayName": "Trello",
+      "description": "Search, create and update boards, lists and cards through Trello's official MCP server.",
+      "version": "0.1.0",
+      "author": {
+        "name": "AION",
+        "url": "https://github.com/AION-by-ASA-Computer"
+      },
+      "category": "productivity",
+      "homepage": "https://trello.com",
+      "tags": [
+        "trello",
+        "boards",
+        "tasks",
+        "atlassian"
+      ],
+      "source": "./plugins/trello",
+      "aion": {
+        "serviceBy": "Atlassian",
+        "auth": "oauth",
+        "docs": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/",
+        "testedOn": null,
+        "description": {
+          "it": "Cerca, crea e aggiorna bacheche, liste e schede con il server MCP ufficiale di Trello."
         }
       }
     }

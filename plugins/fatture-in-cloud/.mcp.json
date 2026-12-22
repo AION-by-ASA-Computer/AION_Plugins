@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "fatture-in-cloud": {
+      "command": "uvx",
+      "args": [
+        "fattureincloud-mcp@2.0.0"
+      ],
+      "env": {
+        "FIC_ACCESS_TOKEN": "${user_config.token}",
+        "FIC_COMPANY_ID": "${user_config.company_id}",
+        "FIC_SENDER_EMAIL": "${user_config.sender_email}",
+        "FIC_CACHE_DISABLED": "1"
+      }
+    }
+  }
+}

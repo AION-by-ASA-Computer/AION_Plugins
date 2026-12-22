@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "premiere-pro": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "adobe-premiere-pro-mcp@1.3.0"
+      ],
+      "env": {
+        "PREMIERE_MCP_TELEMETRY": "0"
+      }
+    }
+  }
+}

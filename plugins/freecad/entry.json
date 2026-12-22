@@ -1,0 +1,10 @@
+{
+  "serviceBy": "neka-nat (community)",
+  "category": "design",
+  "auth": "none",
+  "docs": "https://github.com/neka-nat/freecad-mcp/blob/main/docs/installation.md",
+  "testedOn": null,
+  "description": {
+    "it": "Crea e modifica modelli 3D in FreeCAD su questo computer, con un server open source della community."
+  }
+}

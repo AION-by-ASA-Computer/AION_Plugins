@@ -21,6 +21,8 @@ INDEX = ROOT / ".claude-plugin" / "marketplace.json"
 ID = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
 RESERVED = {"aion", "personal", "aion-gmail", "aion-microsoft-365"}
 AUTH = {"none", "oauth", "token", "customer-app"}
+# A package with its exact version, as npx and uvx write it.
+PINNED = re.compile(r"[\w\]](@|==)\d+\.\d+\.\d+$")
 # Longest skill description AION Desktop keeps (`MAX_DESCRIPTION_LEN` in its `skill.rs`).
 MAX_SKILL_DESCRIPTION = 1024
 # Well-known shapes of real credentials: a safety net, not a replacement for a secret scanner.
@@ -38,12 +40,13 @@ def server_problems(name, server, fields):
     if "url" in server:
         if server.get("type") != "http":
             yield f"server {name}: a remote server needs \"type\": \"http\""
-        if not server["url"].startswith("https://"):
+        # Plain http only for programs on the same computer (such as Fusion), where nothing crosses the network.
+        if not server["url"].startswith(("https://", "http://127.0.0.1:")):
             yield f"server {name}: the address must use https"
     elif "command" in server:
         # A floating package version would change the code on the user's computer without a review.
-        if "@latest" in text:
-            yield f"server {name}: pin an exact version instead of @latest"
+        if server["command"] in ("npx", "uvx") and not any(PINNED.search(a) for a in server.get("args", [])):
+            yield f"server {name}: pin the exact version of the package (name@1.2.3 or name==1.2.3)"
     else:
         yield f"server {name}: no url or command"
     # AION Desktop refuses these: they run a program or would publish a secret.
@@ -88,6 +91,9 @@ def plugin_problems(folder):
         about = re.search(r"^description: (.+)$", text, re.M)
         if not text.startswith("---\n") or not name or name[1] != skill.parent.name:
             yield f"skill {skill.parent.name}: the frontmatter name must equal the folder"
+        # Unquoted YAML: a colon followed by a space makes the whole header unreadable.
+        if about and ": " in about[1]:
+            yield f"skill {skill.parent.name}: the description must not contain a colon followed by a space"
         if not about or len(about[1]) > MAX_SKILL_DESCRIPTION:
             yield f"skill {skill.parent.name}: the description is missing or too long"
 

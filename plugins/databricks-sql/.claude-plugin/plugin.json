@@ -1,0 +1,33 @@
+{
+  "name": "databricks-sql",
+  "displayName": "Databricks SQL",
+  "version": "0.1.0",
+  "description": "Query the data of a Databricks workspace through Databricks' official managed MCP server, with a personal access token.",
+  "author": {
+    "name": "AION",
+    "url": "https://github.com/AION-by-ASA-Computer"
+  },
+  "homepage": "https://www.databricks.com",
+  "license": "Apache-2.0",
+  "keywords": [
+    "databricks",
+    "sql",
+    "lakehouse",
+    "analytics"
+  ],
+  "userConfig": {
+    "host": {
+      "type": "string",
+      "title": "Workspace",
+      "description": "Address of the workspace without https://, for example adb-123.4.azuredatabricks.net . An administrator must enable the managed MCP servers.",
+      "required": true
+    },
+    "token": {
+      "type": "string",
+      "title": "Personal access token",
+      "description": "In Databricks: Settings, Developer, Access tokens. The agent can do what your account can do.",
+      "required": true,
+      "sensitive": true
+    }
+  }
+}

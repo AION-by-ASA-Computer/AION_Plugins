@@ -1,0 +1,32 @@
+{
+  "name": "autocad",
+  "displayName": "AutoCAD",
+  "version": "0.1.0",
+  "description": "Read, check and draw DWG and DXF files with AutoCAD on this Windows computer, through an open source community server. Read-only unless you change it.",
+  "author": {
+    "name": "AION",
+    "url": "https://github.com/AION-by-ASA-Computer"
+  },
+  "homepage": "https://www.autodesk.com/products/autocad",
+  "license": "Apache-2.0",
+  "keywords": [
+    "autocad",
+    "cad",
+    "dwg",
+    "dxf"
+  ],
+  "userConfig": {
+    "read_only": {
+      "type": "boolean",
+      "title": "Read-only",
+      "description": "When on, the agent can read drawings but writes no file.",
+      "default": true
+    },
+    "folders": {
+      "type": "string",
+      "title": "Allowed folders",
+      "description": "Folders the agent may use, separated by commas. Empty means no limit set by this plugin.",
+      "default": ""
+    }
+  }
+}

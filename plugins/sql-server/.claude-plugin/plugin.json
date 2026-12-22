@@ -1,0 +1,28 @@
+{
+  "name": "sql-server",
+  "displayName": "SQL Server",
+  "version": "0.1.0",
+  "description": "Explore the structure of a SQL Server database and query it in read-only mode, through the open source DBHub server.",
+  "author": {
+    "name": "AION",
+    "url": "https://github.com/AION-by-ASA-Computer"
+  },
+  "homepage": "https://www.microsoft.com/sql-server",
+  "license": "Apache-2.0",
+  "keywords": [
+    "database",
+    "sql",
+    "mssql",
+    "sqlserver",
+    "microsoft"
+  ],
+  "userConfig": {
+    "dsn": {
+      "type": "string",
+      "title": "Connection string",
+      "description": "Form: sqlserver://user:password@server:1433/database . Write special characters of the password in URL form (@ becomes %40). For a named instance add ?instanceName=SQLEXPRESS ; for a Windows account add ?authentication=ntlm&domain=COMPANY . Use a database user that can only read. Needs Node.js 22.5 or later.",
+      "required": true,
+      "sensitive": true
+    }
+  }
+}

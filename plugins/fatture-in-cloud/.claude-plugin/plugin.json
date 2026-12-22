@@ -1,0 +1,39 @@
+{
+  "name": "fatture-in-cloud",
+  "displayName": "Fatture in Cloud (TeamSystem)",
+  "version": "0.1.0",
+  "description": "Read and prepare invoices, expenses and clients in Fatture in Cloud, through an open source community server.",
+  "author": {
+    "name": "AION",
+    "url": "https://github.com/AION-by-ASA-Computer"
+  },
+  "homepage": "https://www.fattureincloud.it",
+  "license": "Apache-2.0",
+  "keywords": [
+    "fatture-in-cloud",
+    "teamsystem",
+    "invoices",
+    "accounting"
+  ],
+  "userConfig": {
+    "token": {
+      "type": "string",
+      "title": "Access token",
+      "description": "In Fatture in Cloud: Settings, API and integrations, manual token. Give it only the permissions you need: reading ones, if you do not want the agent to write.",
+      "required": true,
+      "sensitive": true
+    },
+    "company_id": {
+      "type": "string",
+      "title": "Company number",
+      "description": "The number in the address of the page when you are signed in.",
+      "required": true
+    },
+    "sender_email": {
+      "type": "string",
+      "title": "Sender address",
+      "description": "Needed only to send courtesy copies by email.",
+      "default": ""
+    }
+  }
+}

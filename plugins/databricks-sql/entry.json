@@ -1,0 +1,10 @@
+{
+  "serviceBy": "Databricks",
+  "category": "database",
+  "auth": "token",
+  "docs": "https://learn.microsoft.com/azure/databricks/agents/mcp-tools/managed-mcp",
+  "testedOn": null,
+  "description": {
+    "it": "Interroga i dati di un workspace Databricks con il server MCP gestito ufficiale e un token personale."
+  }
+}

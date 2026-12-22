@@ -1,0 +1,10 @@
+{
+  "serviceBy": "IBM",
+  "category": "database",
+  "auth": "token",
+  "docs": "https://github.com/IBM/ibmi-mcp-server/blob/main/docs/configuration.mdx",
+  "testedOn": null,
+  "description": {
+    "it": "Esplora librerie e tabelle di un sistema IBM i (AS/400) e interroga Db2 in sola lettura, con il server MCP open source di IBM."
+  }
+}

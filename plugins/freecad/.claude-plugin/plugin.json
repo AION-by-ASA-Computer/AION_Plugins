@@ -1,0 +1,17 @@
+{
+  "name": "freecad",
+  "displayName": "FreeCAD",
+  "version": "0.1.0",
+  "description": "Create and change 3D models in FreeCAD on this computer, through an open source community server.",
+  "author": {
+    "name": "AION",
+    "url": "https://github.com/AION-by-ASA-Computer"
+  },
+  "homepage": "https://www.freecad.org",
+  "license": "Apache-2.0",
+  "keywords": [
+    "freecad",
+    "cad",
+    "3d"
+  ]
+}

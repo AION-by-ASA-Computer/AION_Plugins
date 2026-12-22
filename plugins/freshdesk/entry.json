@@ -1,0 +1,10 @@
+{
+  "serviceBy": "Freshworks",
+  "category": "productivity",
+  "auth": "token",
+  "docs": "https://support.freshdesk.com/support/solutions/articles/50000012670",
+  "testedOn": null,
+  "description": {
+    "it": "Cerca, legge e aggiorna i ticket di assistenza con il server MCP ufficiale di Freshdesk e una chiave API."
+  }
+}

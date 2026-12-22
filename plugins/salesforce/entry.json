@@ -1,0 +1,10 @@
+{
+  "serviceBy": "Salesforce",
+  "category": "productivity",
+  "auth": "customer-app",
+  "docs": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/create-external-client-app.html",
+  "testedOn": null,
+  "description": {
+    "it": "Cerca e legge account, contatti, opportunità e altri record con il server MCP ufficiale di Salesforce. L'app la crea il tuo amministratore."
+  }
+}

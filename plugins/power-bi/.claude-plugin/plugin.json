@@ -1,0 +1,26 @@
+{
+  "name": "power-bi",
+  "displayName": "Power BI",
+  "version": "0.1.0",
+  "description": "Explore and query the semantic models open in Power BI Desktop, in read-only mode, through Microsoft's MCP server.",
+  "author": {
+    "name": "AION",
+    "url": "https://github.com/AION-by-ASA-Computer"
+  },
+  "homepage": "https://www.microsoft.com/power-platform/products/power-bi",
+  "license": "Apache-2.0",
+  "keywords": [
+    "power-bi",
+    "microsoft",
+    "dax",
+    "analytics"
+  ],
+  "userConfig": {
+    "accept_terms": {
+      "type": "boolean",
+      "title": "I accept Microsoft's terms",
+      "description": "The program has its own licence terms, linked from its page on GitHub. Read them, then turn this on.",
+      "default": false
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "salesforce",
+  "displayName": "Salesforce",
+  "version": "0.1.0",
+  "description": "Search and read accounts, contacts, opportunities and other records through Salesforce's official MCP server. Your administrator creates the app.",
+  "author": {
+    "name": "AION",
+    "url": "https://github.com/AION-by-ASA-Computer"
+  },
+  "homepage": "https://www.salesforce.com",
+  "license": "Apache-2.0",
+  "keywords": [
+    "salesforce",
+    "crm",
+    "sales"
+  ],
+  "userConfig": {
+    "client_id": {
+      "type": "string",
+      "title": "Consumer key",
+      "description": "From the External Client App your administrator creates in Salesforce, with PKCE on, the scopes mcp_api and refresh_token and the callback address http://127.0.0.1:53280/callback .",
+      "required": true
+    },
+    "server": {
+      "type": "string",
+      "title": "Server",
+      "description": "platform/sobject-reads only reads. platform/sobject-all also creates, changes and deletes. For a sandbox put sandbox/ in front.",
+      "default": "platform/sobject-reads"
+    }
+  }
+}

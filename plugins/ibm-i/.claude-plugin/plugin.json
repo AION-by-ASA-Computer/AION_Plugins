@@ -1,0 +1,51 @@
+{
+  "name": "ibm-i",
+  "displayName": "IBM i (AS/400)",
+  "version": "0.1.0",
+  "description": "Explore libraries and tables of an IBM i (AS/400) system and query Db2 in read-only mode, through IBM's open source MCP server.",
+  "author": {
+    "name": "AION",
+    "url": "https://github.com/AION-by-ASA-Computer"
+  },
+  "homepage": "https://github.com/IBM/ibmi-mcp-server",
+  "license": "Apache-2.0",
+  "keywords": [
+    "ibm-i",
+    "as400",
+    "db2",
+    "sql"
+  ],
+  "userConfig": {
+    "host": {
+      "type": "string",
+      "title": "System",
+      "description": "Name or address of the IBM i system. The Mapepire service must be installed and running there.",
+      "required": true
+    },
+    "port": {
+      "type": "string",
+      "title": "Mapepire port",
+      "description": "8076 unless your administrator changed it.",
+      "default": "8076"
+    },
+    "user": {
+      "type": "string",
+      "title": "User profile",
+      "description": "Use a profile that can only read the libraries you need.",
+      "required": true
+    },
+    "password": {
+      "type": "string",
+      "title": "Password",
+      "description": "Password of the user profile.",
+      "required": true,
+      "sensitive": true
+    },
+    "ignore_certificate": {
+      "type": "boolean",
+      "title": "Accept any certificate",
+      "description": "Test systems only: the password could be intercepted. Leave it off if you are not sure.",
+      "default": false
+    }
+  }
+}

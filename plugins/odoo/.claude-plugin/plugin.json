@@ -1,0 +1,51 @@
+{
+  "name": "odoo",
+  "displayName": "Odoo",
+  "version": "0.1.0",
+  "description": "Search and read customers, orders, invoices, products and other Odoo records through an open source community server. Read-only unless you change it.",
+  "author": {
+    "name": "AION",
+    "url": "https://github.com/AION-by-ASA-Computer"
+  },
+  "homepage": "https://www.odoo.com",
+  "license": "Apache-2.0",
+  "keywords": [
+    "odoo",
+    "erp",
+    "crm",
+    "invoices"
+  ],
+  "userConfig": {
+    "url": {
+      "type": "string",
+      "title": "Address",
+      "description": "For example https://company.odoo.com .",
+      "required": true
+    },
+    "database": {
+      "type": "string",
+      "title": "Database",
+      "description": "Name of the Odoo database.",
+      "required": true
+    },
+    "user": {
+      "type": "string",
+      "title": "User",
+      "description": "The login of the user the key belongs to.",
+      "required": true
+    },
+    "api_key": {
+      "type": "string",
+      "title": "API key",
+      "description": "In Odoo: your profile, Account security, New API key. The agent sees what this user sees.",
+      "required": true,
+      "sensitive": true
+    },
+    "access": {
+      "type": "string",
+      "title": "Access",
+      "description": "read: only reads, on any Odoo. off: the administrator decides, with the MCP Server module installed in Odoo.",
+      "default": "read"
+    }
+  }
+}

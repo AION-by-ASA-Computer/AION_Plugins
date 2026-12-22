@@ -1,0 +1,17 @@
+{
+  "name": "solidworks",
+  "displayName": "SOLIDWORKS",
+  "version": "0.1.0",
+  "description": "Model parts and assemblies in SOLIDWORKS on this Windows computer, through an open source community server.",
+  "author": {
+    "name": "AION",
+    "url": "https://github.com/AION-by-ASA-Computer"
+  },
+  "homepage": "https://www.solidworks.com",
+  "license": "Apache-2.0",
+  "keywords": [
+    "solidworks",
+    "cad",
+    "3d"
+  ]
+}

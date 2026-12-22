@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "ibm-i": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@ibm/ibmi-mcp-server@0.7.0",
+        "--transport",
+        "stdio",
+        "--builtin-tools",
+        "--execute-sql"
+      ],
+      "env": {
+        "DB2i_HOST": "${user_config.host}",
+        "DB2i_PORT": "${user_config.port}",
+        "DB2i_USER": "${user_config.user}",
+        "DB2i_PASS": "${user_config.password}",
+        "DB2i_IGNORE_UNAUTHORIZED": "${user_config.ignore_certificate}",
+        "IBMI_EXECUTE_SQL_READONLY": "true"
+      }
+    }
+  }
+}

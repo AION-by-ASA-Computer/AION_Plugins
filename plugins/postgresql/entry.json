@@ -1,0 +1,10 @@
+{
+  "serviceBy": "Bytebase",
+  "category": "database",
+  "auth": "token",
+  "docs": "https://dbhub.ai/docs/config/read-only-mode",
+  "testedOn": null,
+  "description": {
+    "it": "Esplora la struttura di un database PostgreSQL e lo interroga in sola lettura, con il server open source DBHub."
+  }
+}

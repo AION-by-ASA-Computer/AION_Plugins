@@ -1,0 +1,33 @@
+{
+  "name": "freshdesk",
+  "displayName": "Freshdesk",
+  "version": "0.1.0",
+  "description": "Search, read and update support tickets through Freshdesk's official MCP server, with an API key.",
+  "author": {
+    "name": "AION",
+    "url": "https://github.com/AION-by-ASA-Computer"
+  },
+  "homepage": "https://www.freshworks.com/freshdesk/",
+  "license": "Apache-2.0",
+  "keywords": [
+    "freshdesk",
+    "freshworks",
+    "support",
+    "tickets"
+  ],
+  "userConfig": {
+    "subdomain": {
+      "type": "string",
+      "title": "Subdomain",
+      "description": "The first part of your Freshdesk address: for company.freshdesk.com type company. Custom domains do not work.",
+      "required": true
+    },
+    "api_key": {
+      "type": "string",
+      "title": "API key",
+      "description": "In Freshdesk: your picture, Profile settings, View API key. The agent can do what your account can do.",
+      "required": true,
+      "sensitive": true
+    }
+  }
+}

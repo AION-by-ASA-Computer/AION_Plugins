@@ -1,0 +1,10 @@
+{
+  "serviceBy": "Microsoft",
+  "category": "database",
+  "auth": "none",
+  "docs": "https://github.com/microsoft/powerbi-modeling-mcp",
+  "testedOn": null,
+  "description": {
+    "it": "Esplora e interroga in sola lettura i modelli semantici aperti in Power BI Desktop, con il server MCP di Microsoft."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "power-bi": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@microsoft/powerbi-modeling-mcp@1.0.2",
+        "--start",
+        "--readonly"
+      ],
+      "env": {
+        "PBI_MODELING_MCP_ACCEPT_EULA": "${user_config.accept_terms}"
+      }
+    }
+  }
+}

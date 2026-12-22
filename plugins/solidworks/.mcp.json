@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "solidworks": {
+      "command": "uvx",
+      "args": [
+        "solidworks-mcp@0.22.1"
+      ]
+    }
+  }
+}

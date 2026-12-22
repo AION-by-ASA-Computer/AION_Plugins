@@ -1,0 +1,10 @@
+{
+  "serviceBy": "taylorwilsdon (community)",
+  "category": "productivity",
+  "auth": "customer-app",
+  "docs": "https://github.com/taylorwilsdon/google_workspace_mcp",
+  "testedOn": null,
+  "description": {
+    "it": "Gmail, Drive, Calendar, Documenti e Fogli in sola lettura, con un server open source della community. L'app Google la crea il tuo amministratore."
+  }
+}

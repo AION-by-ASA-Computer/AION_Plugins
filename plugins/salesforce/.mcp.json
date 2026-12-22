@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "salesforce": {
+      "type": "http",
+      "url": "https://api.salesforce.com/platform/mcp/v1/${user_config.server}",
+      "oauth": {
+        "clientId": "${user_config.client_id}",
+        "callbackPort": 53280,
+        "scopes": [
+          "mcp_api",
+          "refresh_token"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "autodesk-fusion",
+  "displayName": "Autodesk Fusion",
+  "version": "0.1.0",
+  "description": "Create, change and inspect 3D geometry in Autodesk Fusion through the MCP server built into Fusion.",
+  "author": {
+    "name": "AION",
+    "url": "https://github.com/AION-by-ASA-Computer"
+  },
+  "homepage": "https://www.autodesk.com/products/fusion-360",
+  "license": "Apache-2.0",
+  "keywords": [
+    "autodesk",
+    "fusion",
+    "fusion-360",
+    "cad",
+    "cam"
+  ]
+}

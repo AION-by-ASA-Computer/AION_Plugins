@@ -1,0 +1,10 @@
+{
+  "serviceBy": "Atlassian",
+  "category": "productivity",
+  "auth": "oauth",
+  "docs": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/",
+  "testedOn": null,
+  "description": {
+    "it": "Cerca, crea e aggiorna bacheche, liste e schede con il server MCP ufficiale di Trello."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "serviceBy": "Mediaform (community)",
+  "category": "productivity",
+  "auth": "token",
+  "docs": "https://github.com/aringad/fattureincloud-mcp",
+  "testedOn": null,
+  "description": {
+    "it": "Legge e prepara fatture, spese e clienti in Fatture in Cloud, con un server open source della community."
+  }
+}

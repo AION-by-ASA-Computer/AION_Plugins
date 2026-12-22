@@ -1,0 +1,10 @@
+{
+  "serviceBy": "ahujasid (community)",
+  "category": "design",
+  "auth": "none",
+  "docs": "https://github.com/ahujasid/mcp-for-blender",
+  "testedOn": null,
+  "description": {
+    "it": "Crea e modifica scene 3D in Blender su questo computer, con un server open source della community."
+  }
+}
