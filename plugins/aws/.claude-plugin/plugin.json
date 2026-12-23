@@ -1,0 +1,19 @@
+{
+  "name": "aws",
+  "displayName": "AWS",
+  "version": "0.1.0",
+  "description": "Inspect and manage the resources of an AWS account through Amazon's official MCP server, signing in from the browser.",
+  "author": {
+    "name": "AION",
+    "url": "https://github.com/AION-by-ASA-Computer"
+  },
+  "homepage": "https://aws.amazon.com",
+  "license": "Apache-2.0",
+  "keywords": [
+    "aws",
+    "amazon",
+    "cloud",
+    "s3",
+    "ec2"
+  ]
+}

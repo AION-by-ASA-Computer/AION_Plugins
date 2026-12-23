@@ -7,6 +7,7 @@ The format is the one of Claude plugins, so the catalog also works in Claude Cod
 |---|---|---|---|---|---|
 | `autocad` | AutoCAD | U-C4N (community) | This computer (uv) | None | Not yet |
 | `autodesk-fusion` | Autodesk Fusion | Autodesk | This computer (the program itself) | None | Not yet |
+| `aws` | AWS | Amazon Web Services | Vendor | Account sign-in | Not yet |
 | `blender` | Blender | ahujasid (community) | This computer (uv) | None | Not yet |
 | `calendly` | Calendly | Calendly | Vendor | Account sign-in | Not yet |
 | `clickup` | ClickUp | ClickUp | Vendor | Account sign-in | Not yet |
