@@ -65,6 +65,35 @@
       }
     },
     {
+      "name": "aws",
+      "displayName": "AWS",
+      "description": "Inspect and manage the resources of an AWS account through Amazon's official MCP server, signing in from the browser.",
+      "version": "0.1.0",
+      "author": {
+        "name": "AION",
+        "url": "https://github.com/AION-by-ASA-Computer"
+      },
+      "category": "development",
+      "homepage": "https://aws.amazon.com",
+      "tags": [
+        "aws",
+        "amazon",
+        "cloud",
+        "s3",
+        "ec2"
+      ],
+      "source": "./plugins/aws",
+      "aion": {
+        "serviceBy": "Amazon Web Services",
+        "auth": "oauth",
+        "docs": "https://docs.aws.amazon.com/agent-toolkit/latest/userguide/oauth-authentication.html",
+        "testedOn": null,
+        "description": {
+          "it": "Controlla e gestisce le risorse di un account AWS con il server MCP ufficiale di Amazon, accedendo dal browser."
+        }
+      }
+    },
+    {
       "name": "blender",
       "displayName": "Blender",
       "description": "Create and change 3D scenes in Blender on this computer, through an open source community server.",

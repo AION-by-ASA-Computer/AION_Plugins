@@ -1,0 +1,10 @@
+{
+  "serviceBy": "Amazon Web Services",
+  "category": "development",
+  "auth": "oauth",
+  "docs": "https://docs.aws.amazon.com/agent-toolkit/latest/userguide/oauth-authentication.html",
+  "testedOn": null,
+  "description": {
+    "it": "Controlla e gestisce le risorse di un account AWS con il server MCP ufficiale di Amazon, accedendo dal browser."
+  }
+}
